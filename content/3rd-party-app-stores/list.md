@@ -102,3 +102,13 @@ Source link:
 https://github.com/justserdar/ZimaOS-AppStore/archive/refs/tags/latest-v0.0.8.zip
 ```
 [GitHub Repo](https://github.com/justserdar/ZimaOS-AppStore)
+
+## 10. Tommy's Casaos App store
+
+A personal CasaOS/ZimaOS app store featuring Degoog, a self-hosted search engine aggregator, and Silo, a self-hosted media server for films, series, audiobooks, ebooks, podcasts, and manga.
+Source link:
+
+``` bash
+https://github.com/Snootjrtwk/zimaos-appstore/archive/refs/heads/main.zip
+```
+[GitHub Repo](https://github.com/Snootjrtwk/zimaos-appstore)
